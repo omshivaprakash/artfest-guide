@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this dataset, please cite it as below and keep the CC BY 4.0 attribution."
+title: "ArtFest Guide: open data on art biennales, triennials and art fairs"
+type: dataset
+authors:
+  - alias: omshivaprakash
+repository-code: "https://github.com/omshivaprakash/artfest-guide"
+url: "https://omshivaprakash.github.io/artfest-guide/"
+license: CC-BY-4.0
+version: "2026.12.07"
+date-released: "2026-12-07"
+keywords:
+  - art biennales
+  - art fairs
+  - contemporary art
+  - India
+  - open data

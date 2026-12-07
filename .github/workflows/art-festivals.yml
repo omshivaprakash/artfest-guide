@@ -1,0 +1,9 @@
+name: art-festivals
+on:
+  schedule: [{ cron: '23 4 * * 1' }]   # UTC, weekly on Monday
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  sync:
+    uses: ./.github/workflows/extract.yml
+    with: { name: art-festivals, packages: 'pillow', args: '.cache/art-festivals' }

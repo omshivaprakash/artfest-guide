@@ -1,0 +1,8 @@
+{
+  "about": "Data freshness shown on the home page. One entry per source. Hand-kept files carry `updated` here; a scheduled extractor in tools/extractors/<id>/ leaves it out, and the shared workflow stamps data/<id>/sync.json whenever new data lands.",
+  "sources": [
+    { "id": "hand", "label": "Indian events, usual months and corrections, checked by hand against the events' own sites", "updated": "2026-12-07", "records": 25, "schedule": "by hand" },
+    { "id": "art-festivals", "label": "Biennales, triennials and art fairs, with places, types, descriptions and logos from Wikidata, Wikipedia and Commons", "schedule": "weekly" },
+    { "id": "editions", "label": "Past editions, dates, curators and artists from Wikidata", "schedule": "weekly" }
+  ]
+}

@@ -1,0 +1,9 @@
+name: editions
+on:
+  schedule: [{ cron: '41 5 * * 1' }]   # UTC, weekly on Monday, after art-festivals so new events get their editions
+  workflow_dispatch:
+permissions: { contents: write }
+jobs:
+  sync:
+    uses: ./.github/workflows/extract.yml
+    with: { name: editions, args: '.cache/editions' }
