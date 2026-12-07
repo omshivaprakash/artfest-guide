@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>ArtFest Guide</title>
+<meta name="description" content="Art biennales, triennials and art fairs around the world, starting with India: when they are on, past editions, curators and artists. Free, works offline.">
+<meta property="og:type" content="website"><meta property="og:site_name" content="ArtFest Guide"><meta property="og:title" content="ArtFest Guide: biennales, art fairs and the people behind them">
+<meta property="og:description" content="Art biennales, triennials and art fairs around the world, starting with India: when they are on, past editions, curators and artists. Free, works offline.">
+<meta property="og:image" content="https://omshivaprakash.github.io/artfest-guide/assets/og.jpg?v=1"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="ArtFest Guide: 244 art biennales and fairs worldwide"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:url" content="https://omshivaprakash.github.io/artfest-guide/">
+<meta name="twitter:card" content="summary_large_image"><meta name="twitter:image" content="https://omshivaprakash.github.io/artfest-guide/assets/og.jpg?v=1"><meta name="twitter:image:alt" content="ArtFest Guide: 244 art biennales and fairs worldwide">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f766e">
+<meta name="mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="ArtFest Guide">
+<link rel="icon" type="image/svg+xml" href="assets/logo.svg">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<link rel="stylesheet" href="fonts/fonts.css">
+<link rel="stylesheet" href="style.css">
+<script defer src="geo.js"></script>
+<script defer src="calendar.js"></script>
+<script defer src="i18n.js"></script>
+<script defer src="app.js"></script>
+</head>
+<body>
+<div class="app">
+<header class="fbar">
+  <div class="brand">
+    <b><a class="home" href="./"><img class="lgm" src="assets/logo.svg" alt="" width="24" height="24">ArtFest Guide</a></b>
+    <span class="bt">Biennales, art fairs and the people behind them</span>
+    <span class="bb"><button type="button" class="fsearch" id="open-search">Search</button><button type="button" class="fsearch" id="open-explore">Explore</button><button type="button" class="fsearch" id="open-about">About</button></span>
+  </div>
+  <div class="fb-l" id="festival-strip" role="group" aria-label="Choose an event"></div>
+  <div class="fline" id="festival-line" hidden></div>
+  <nav class="tabs" id="tabs" aria-label="Guide sections"></nav>
+</header>
+<p class="empty" id="loading" role="status">Loading biennales, fairs and artists…</p>
+
+<main class="view" id="home" hidden>
+  <div class="body"><section data-pane="overview"><div class="top">
+    <h1>When the art world gathers, starting with India</h1>
+    <p class="sub">Biennales, triennials and art fairs side by side: when they are on, their past editions, who curated them and which artists showed. The world list comes from Wikidata; Indian events are checked by hand.</p>
+    <div class="lsw" role="group" aria-label="Language"><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="kn" lang="kn">ಕನ್ನಡ</button><button type="button" data-lang="hi" lang="hi">हिन्दी</button></div>
+  </div>
+  <div class="kpis" id="home-kpis"></div>
+    <div class="ovrow"><div class="panel ovwhen" id="ov-when"></div><div id="ov-fom"></div></div>
+    <div class="logos ovlogos" id="ov-logos"></div></section>
+    <section data-pane="now" hidden><div class="hwhen" id="home-when"></div></section>
+    <section data-pane="festivals" hidden><div class="fgrid" id="festival-cards"></div></section>
+    <section class="homeexplore" data-pane="explore" hidden>
+      <div class="panel mapwrap" id="home-map"></div>
+      <div class="homelinks">
+        <h2 class="vh">Explore</h2>
+        <p class="sub">Where art events happen, when they are on, and the curators and artists who return across them.</p>
+        <button type="button" class="hlink" data-go="map">World map of art events ›</button>
+        <button type="button" class="hlink" data-go="calendar">Art calendar: on now and next ›</button>
+        <button type="button" class="hlink" data-go="curators">Curators across biennales ›</button>
+        <button type="button" class="hlink" data-go="artists">Artists across events ›</button>
+        <button type="button" class="hlink" data-go="world">Find an event by country, state or city ›</button>
+        <button type="button" class="hlink" data-go="past">Events no longer held: an archive by type ›</button>
+        <p class="legend"><span><i></i>In the guide</span><span><i class="wip"></i>Listed</span></p>
+      </div>
+    </section>
+    <section class="hstats" id="home-stats" data-pane="numbers" hidden></section>
+    <section data-pane="notable" hidden><h2 class="vh">Notable art events worldwide</h2><div class="logos" id="home-logos"></div></section>
+    <section data-pane="data" hidden><div class="panel sync" id="home-sync" hidden><h5>Data freshness</h5><ul id="sync-list"></ul></div></section></div>
+</main>
+
+<main class="view" id="discover" hidden>
+  <div class="top">
+    <p class="kicker" id="d-kicker"></p>
+    <h1 id="d-title"></h1>
+    <p class="sub" id="d-sub"></p>
+  </div>
+  <div class="kpis" id="d-kpis"></div>
+  <div class="panel"><h5>Artists on record per edition</h5><div class="bars" id="d-bars"></div></div>
+  <h2 class="vh" id="d-shelf-title">Editions</h2>
+  <div class="body"><div class="shelf" id="d-shelf"></div></div>
+</main>
+
+<main class="view" id="explore" hidden>
+  <div class="seg" id="ex-mode" role="group" aria-label="What to map"></div>
+  <p class="sub" id="ex-note"></p>
+  <div class="exgrid">
+    <div class="panel mapwrap" id="ex-map"></div>
+    <div class="exbars" id="ex-bars"></div>
+  </div>
+</main>
+
+<main class="view" id="calendar" hidden>
+  <div class="top">
+    <h1>Art calendar</h1>
+    <p class="sub" id="cal-sub"></p>
+  </div>
+  <div class="body"><div class="calsum" id="cal-summary"></div><div class="calgrid" id="cal-months"></div></div>
+</main>
+
+<main class="view" id="archive" hidden>
+  <h1 class="visually-hidden" id="archive-title">Events</h1>
+  <div class="srow">
+    <label class="grow-1"><span class="visually-hidden">Search</span><input type="search" id="search" placeholder="Search events, cities, people…" autocomplete="off"></label>
+    <label class="place" hidden><span class="visually-hidden">Country</span><select id="country"></select></label>
+    <label class="place" hidden><span class="visually-hidden">State or province</span><select id="state"></select></label>
+    <label class="place" hidden><span class="visually-hidden">City</span><select id="city"></select></label>
+    <label id="kind-label" hidden><span class="visually-hidden">Event type</span><select id="kind"></select></label>
+    <label id="facet-label"><span class="visually-hidden" id="facet-caption">Region</span><select id="facet"></select></label>
+  </div>
+  <div class="fb-l pastchips" id="past-types" role="group" aria-label="Event type" hidden></div>
+  <p class="meta pastnote" id="past-note" hidden></p>
+  <div class="meta-row"><p class="meta" id="count" aria-live="polite"></p><button type="button" class="x" id="reset">Clear</button></div>
+  <div class="body"><div id="results" class="results"></div></div>
+</main>
+
+<nav class="pager" id="pager" aria-label="Results pages" hidden>
+  <button type="button" class="pbtn" id="previous">‹ Prev</button>
+  <span id="page-status" aria-live="polite"></span>
+  <button type="button" class="pbtn" id="next">Next ›</button>
+</nav>
+</div>
+
+<dialog id="detail" aria-labelledby="detail-title"><form method="dialog"><button class="close" aria-label="Close">×</button></form><div id="detail-content"></div></dialog>
+</body>
+</html>

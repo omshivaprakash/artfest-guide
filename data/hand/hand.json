@@ -1,0 +1,215 @@
+{
+  "about": "Checked by hand. `guide` is the festival strip. `festivals` adds to or corrects the Wikidata records by id; an id that Wikidata does not list (or lists without a country) is added whole. `month` is the usual months only, from the event's past editions, never exact dates. `last` is the year of the latest edition, where Wikidata is behind. `every` is how often it is held, in years.",
+  "guide": [
+    "Q205751",
+    "Q72823",
+    "Q653360",
+    "Q684443",
+    "Q484487",
+    "Q2593970",
+    "Q4264999",
+    "Q96405323"
+  ],
+  "festivals": {
+    "Q205751": {
+      "short": "Venice",
+      "month": "April–November",
+      "every": 2,
+      "last": 2026
+    },
+    "Q72823": {
+      "short": "documenta",
+      "month": "June–September",
+      "every": 5
+    },
+    "Q653360": {
+      "short": "São Paulo",
+      "month": "September–December",
+      "every": 2,
+      "last": 2025
+    },
+    "Q684443": {
+      "short": "Art Basel",
+      "city": "Basel",
+      "state": "Basel-Stadt",
+      "ll": [
+        7.59,
+        47.56
+      ],
+      "month": "June",
+      "every": 1
+    },
+    "Q484487": {
+      "short": "Gwangju",
+      "month": "September–December",
+      "every": 2,
+      "last": 2024
+    },
+    "Q2593970": {
+      "short": "Kochi-Muziris",
+      "city": "Kochi",
+      "state": "Kerala",
+      "ll": [
+        76.26,
+        9.97
+      ],
+      "month": "December–March",
+      "every": 2,
+      "last": 2025,
+      "url": "https://www.kochimuzirisbiennale.org/"
+    },
+    "Q4264999": {
+      "name": "India Art Fair",
+      "short": "India Art Fair",
+      "desc": "art fair held in New Delhi, India",
+      "country": "India",
+      "state": "Delhi",
+      "city": "New Delhi",
+      "region": "India",
+      "ll": [
+        77.21,
+        28.61
+      ],
+      "since": 2008,
+      "month": "February",
+      "every": 1,
+      "types": [
+        "Art fair",
+        "Contemporary art"
+      ],
+      "url": "https://indiaartfair.in/",
+      "wiki": "https://en.wikipedia.org/wiki/India_Art_Fair"
+    },
+    "Q96405323": {
+      "short": "Serendipity",
+      "city": "Panaji",
+      "state": "Goa",
+      "ll": [
+        73.83,
+        15.5
+      ],
+      "month": "December",
+      "every": 1
+    },
+    "Q6349943": {
+      "city": "Mumbai",
+      "state": "Maharashtra",
+      "ll": [
+        72.83,
+        18.93
+      ],
+      "month": "February"
+    },
+    "Q1464827": {
+      "city": "London",
+      "state": "England",
+      "ll": [
+        -0.15,
+        51.53
+      ],
+      "month": "October"
+    },
+    "Q452897": {
+      "short": "TEFAF",
+      "city": "Maastricht",
+      "state": "Limburg",
+      "ll": [
+        5.69,
+        50.85
+      ],
+      "month": "March"
+    },
+    "Q705401": {
+      "city": "Miami Beach",
+      "state": "Florida",
+      "ll": [
+        -80.13,
+        25.79
+      ],
+      "month": "December",
+      "every": 1
+    },
+    "Q677294": {
+      "month": "March–August"
+    },
+    "Q1674845": {
+      "month": "September–November"
+    },
+    "Q857674": {
+      "month": "March–June",
+      "last": 2026
+    },
+    "Q19543952": {
+      "month": "February–June",
+      "last": 2025
+    },
+    "Q821255": {
+      "month": "June–September",
+      "last": 2025
+    },
+    "Q6658316": {
+      "month": "June–September",
+      "last": 2025
+    },
+    "Q318027": {
+      "month": "June–October",
+      "every": 10,
+      "last": 2017
+    },
+    "Q11566547": {
+      "month": "April–November",
+      "last": 2025,
+      "every": 3
+    },
+    "Q11256639": {
+      "month": "September–November",
+      "last": 2025,
+      "every": 3
+    },
+    "Q110893677": {
+      "month": "September",
+      "every": 1
+    },
+    "chitra-santhe": {
+      "name": "Chitra Santhe",
+      "desc": "one-day open-air art fair on Kumara Krupa Road, run by Karnataka Chitrakala Parishath",
+      "country": "India",
+      "state": "Karnataka",
+      "city": "Bengaluru",
+      "region": "India",
+      "ll": [
+        77.58,
+        12.99
+      ],
+      "month": "January",
+      "every": 1,
+      "types": [
+        "Art fair"
+      ],
+      "url": "https://karnatakachitrakalaparishath.com/"
+    },
+    "art-mumbai": {
+      "name": "Art Mumbai",
+      "desc": "art fair held in Mumbai, India",
+      "country": "India",
+      "state": "Maharashtra",
+      "city": "Mumbai",
+      "region": "India",
+      "ll": [
+        72.82,
+        18.98
+      ],
+      "since": 2023,
+      "month": "November",
+      "every": 1,
+      "types": [
+        "Art fair",
+        "Contemporary art"
+      ],
+      "url": "https://artmumbai.com/"
+    },
+    "Q262478": {
+      "city": "Paris"
+    }
+  }
+}
