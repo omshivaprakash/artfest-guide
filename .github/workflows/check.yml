@@ -9,4 +9,4 @@ jobs:
         with:
           node-version: 20
       - name: Validate app and data
-        run: node --check app.js && node --check i18n.js && node check.mjs
+        run: node --check app.js && node --check i18n.js && node check.mjs && node --check event-watch.mjs
